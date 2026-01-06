@@ -1,0 +1,52 @@
+<!--
+   shop.html
+  The shop interface for purchasing sweet products.
+  Provides product selection and purchase submission.
+-->
+
+<!DOCTYPE  html>
+<html  lang="en">
+<head>
+  <meta  charset="UTF-8">
+  <title>Sweet Shop - Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <!--  Navigation bar as seen on all pages -->
+  <nav  class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div  class="container-fluid">
+      <a class="navbar-brand" href="/">Sweet Shop</a>
+      <div>
+        <a href="/shop.html" class="btn btn-light me-2">Shop</a>
+        <a href="/order.html" class="btn btn-light me-2">Order</a>
+        <a href="/login.html" class="btn btn-outline-light">Login</a>
+      </div>
+    </div>
+  </nav>
+  
+  <div  class="container mt-4">
+    <h2>Shop Sweet Treats</h2>
+    <!--
+      SHOP FORM SECTION
+      #shop-form: wraps product selection
+      #shop-products: injected with product cards by JavaScript
+      #shop-error: displays feedback/error messages
+    -->
+    <form  id="shop-form">
+      <div  class="row" id="shop-products">
+        <!-- Product cards inserted by js/main.js -->
+      </div>
+      <button  class="btn btn-primary mt-3" type="submit">Purchase Selected</button>
+    </form>
+    <div  id="shop-error"></div>
+  </div>
+  
+  <footer  class="text-center mt-5 mb-2">
+    <hr>
+    <p  id="footer-year"></p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

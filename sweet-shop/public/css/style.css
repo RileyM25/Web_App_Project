@@ -1,0 +1,53 @@
+/*
+  style.css
+  Custom styling for Sweet Shop web application.
+*/
+
+/*
+  NAVBAR SECTION
+  Adjusts branding appearance and default spacing
+*/
+.navbar-brand {
+  display: flex;             /* Horizontally aligns logo & name */
+  align-items: center;
+}
+
+/*
+  Ensures carousel always has a visible area
+*/
+#carousel-inner, .carousel-inner {
+  min-height: 350px;         /* Carousel height for image display */
+}
+
+footer {
+  font-size: 0.9rem;
+  color: #767676;            /* Subtle grayscale color for footer text */
+}
+
+/*
+  #shop-products
+  Layout for products grid on shop.html
+*/
+#shop-products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;                 /* Space between product cards */
+}
+
+/*
+  .card
+  Style for each product card, ensures shadow and consistent heights
+*/
+.card {
+  min-height: 100%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/*
+  .alert
+  For error/success messages
+*/
+.alert {
+  margin-top: 1rem;
+}
+
